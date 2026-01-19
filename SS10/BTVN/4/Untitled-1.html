@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Giao diện món ăn</title>
+  <style>
+    .grid-container {
+      display: flex;
+      flex-wrap: wrap; 
+      justify-content: space-between; 
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .food-item {
+      flex: 1 1 30%; 
+      max-width: 30%;
+      box-sizing: border-box;
+      text-align: center;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 10px;
+      background-color: #f9f9f9;
+    }
+
+    .food-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .food-name {
+      margin-top: 10px;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    @media (max-width: 768px) {
+      .food-item {
+        max-width: 45%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .food-item {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="grid-container">
+    <div class="food-item">
+      <img src="Screenshot 2026-01-19 133354.png" alt="Macaroons">
+      <div class="food-name">Macaroons</div>
+    </div>
+    <div class="food-item">
+      <img src="Screenshot 2026-01-19 133401.png" alt="Hamburger and Fries">
+      <div class="food-name">Hamburger and Fries</div>
+    </div>
+    <div class="food-item">
+      <img src="Screenshot 2026-01-19 133411.png" alt="Avocado and Basil">
+      <div class="food-name">Avocado & Basil Bread</div>
+    </div>
+    <div class="food-item">
+      <img src="Screenshot 2026-01-19 133417.png" alt="Grilled Meat">
+      <div class="food-name">Grilled Meat</div>
+    </div>
+    <div class="food-item">
+      <img src="Screenshot 2026-01-19 133423.png" alt="Fish">
+      <div class="food-name">Fish</div>
+    </div>
+    <div class="food-item">
+      <img src="Screenshot 2026-01-19 133430.png" alt="Steak">
+      <div class="food-name">Steak</div>
+    </div>
+  </div>
+
+</body>
+</html>

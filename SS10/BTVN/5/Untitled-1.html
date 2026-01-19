@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Món Nổi Bật Hôm Nay</title>
+<style>
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 40px;
+}
+
+h2 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-areas:
+    "a b c"
+    "d d e";
+  gap: 24px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.a { grid-area: a; }
+.b { grid-area: b; }
+.c { grid-area: c; }
+.d { grid-area: d; }
+.e { grid-area: e; }
+
+
+.card img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.card.big img {
+  height: 240px;
+}
+
+.card.small img {
+  height: 180px;
+}
+
+
+.info {
+  padding: 14px;
+  text-align: center;
+}
+
+.name {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.price {
+  color: #d18a3c;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .menu {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "a a"
+      "b c"
+      "d d"
+      "e e";
+  }
+}
+
+@media (max-width: 500px) {
+  .menu {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "a"
+      "b"
+      "c"
+      "d"
+      "e";
+  }
+}
+</style>
+</head>
+
+<body>
+
+<h2>Món Nổi Bật Hôm Nay</h2>
+
+<div class="menu">
+
+  <div class="card big a">
+    <img src="Screenshot 2026-01-19 134438.png">
+    <div class="info">
+      <div class="name">Grilled Wagyu Beef Tenderloin</div>
+      <div class="price">1.200.000 ₫</div>
+    </div>
+  </div>
+
+  <div class="card small b">
+    <img src="Screenshot 2026-01-19 134446.png">
+    <div class="info">
+      <div class="name">Seared Scallops</div>
+      <div class="price">320.000 ₫</div>
+    </div>
+  </div>
+
+  <div class="card small c">
+    <img src="Screenshot 2026-01-19 134453.png">
+    <div class="info">
+      <div class="name">Truffle Deviled Eggs</div>
+      <div class="price">180.000 ₫</div>
+    </div>
+  </div>
+
+  <div class="card big d">
+    <img src="Screenshot 2026-01-19 134501.png">
+    <div class="info">
+      <div class="name">Lobster Bisque</div>
+      <div class="price">420.000 ₫</div>
+    </div>
+  </div>
+
+  <div class="card big e">
+    <img src="Screenshot 2026-01-19 134508.png">
+    <div class="info">
+      <div class="name">Pan-Seared Foie Gras</div>
+      <div class="price">580.000 ₫</div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
